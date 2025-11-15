@@ -1,0 +1,45 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+background-color: black;
+}
+
+.container{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+
+#canvas1{
+border: 5px solid white;
+}
+
+.controls{
+display: flex;  
+}
+
+.controls > input{
+    border: 2px solid white;
+    width: 60%;
+    cursor: pointer;
+}
+
+.controls > label{
+    width: 35%;
+    color: white;
+    font-size: 15px;
+}
+.controls > #selectImageButton{
+ width: 35%;
+    color: white;
+    font-size: 10px; 
+    background-color: rgb(48, 53, 53);
+    cursor: pointer;
+}
